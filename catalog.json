@@ -1,0 +1,92 @@
+[
+  {
+    "market": "Home Services",
+    "slug": "home-services",
+    "business": "Delta Home Services",
+    "business_slug": "delta-home-services",
+    "live_url": "https://carlosc500.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0147",
+    "city": null
+  },
+  {
+    "market": "Dental",
+    "slug": "dental",
+    "business": "BrightPath Dental",
+    "business_slug": "brightpath-dental",
+    "live_url": "https://carlosc501.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0163",
+    "city": "Lathrop, CA"
+  },
+  {
+    "market": "Restaurant",
+    "slug": "restaurant",
+    "business": "Casa Verde Cocina",
+    "business_slug": "casa-verde-cocina",
+    "live_url": "https://carlosc502.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0119",
+    "city": "Modesto, CA"
+  },
+  {
+    "market": "Professional Services",
+    "slug": "professional-services",
+    "business": "Hartwell Law Group",
+    "business_slug": "hartwell-law-group",
+    "live_url": "https://carlosc503.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0143",
+    "city": "Stockton, CA"
+  },
+  {
+    "market": "Beauty / Wellness",
+    "slug": "beauty-wellness",
+    "business": "Valley Glow Med Spa",
+    "business_slug": "valley-glow-med-spa",
+    "live_url": "https://carlosc504.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0126",
+    "city": "Tracy, CA"
+  },
+  {
+    "market": "Gym",
+    "slug": "gym",
+    "business": "IronWorks Fitness",
+    "business_slug": "ironworks-fitness",
+    "live_url": "https://carlosc505.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0135",
+    "city": "Manteca, CA"
+  },
+  {
+    "market": "Real Estate",
+    "slug": "real-estate",
+    "business": "Summit Realty Group",
+    "business_slug": "summit-realty-group",
+    "live_url": "https://carlosc506.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0158",
+    "city": "Lathrop, CA"
+  },
+  {
+    "market": "Auto Repair",
+    "slug": "auto-repair",
+    "business": "Pacific Auto Care",
+    "business_slug": "pacific-auto-care",
+    "live_url": "https://carlosc507.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0171",
+    "city": "Stockton, CA"
+  },
+  {
+    "market": "Caf\u00e9 / Bakery",
+    "slug": "cafe-bakery",
+    "business": "Harvest Table Bakery & Caf\u00e9",
+    "business_slug": "harvest-table-bakery",
+    "live_url": "https://carlosc508.sg-host.com/",
+    "hub": "https://ccfamily.com/examples",
+    "phone": "(209) 555-0184",
+    "city": "Modesto, CA"
+  }
+]
